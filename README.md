@@ -80,7 +80,7 @@ shopverse_api/
 # 1️⃣ Clonar repositorio
 
 ```bash
-git clone https://github.com/TU-USUARIO/shopverse_api.git
+git clone https://github.com/SheylaChuco/shopverse_api.git
 ```
 
 ---
